@@ -1,1 +1,8 @@
-"# lab-02-4C24-PCH" 
+\# lab-02-4C24-2024-PCH
+
+Descripción breve del proyecto
+
+\## Getting Started
+
+Instrucciones para empezar el proyecto
+
